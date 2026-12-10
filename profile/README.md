@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/lockup-horizontal-dark.png" alt="Terecode" width="100%" />
+  <img src="assets/terecode-banner.png" alt="Terecode" width="100%" />
 </div>
 
 <div align="center">
