@@ -19,9 +19,7 @@
 <br />
 
 <div align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=typescript,react,vue,angular,svelte,git&titles=true" alt="Technology stack" />
-  </a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,react,vue,angular,svelte,git&amp;theme=dark" alt="TypeScript · React · Vue · Angular · Svelte · Git" /></a>
 </div>
 
 ---
